@@ -1,0 +1,16 @@
+1775678696s 1 https://dandiarchive.s3.amazonaws.com/zarr/fb7d2513-4b16-4fb6-a9d0-a51154ed3edd/processing/VISp_4/dff_timeseries/dff_timeseries/rois/.zarray?versionId=UFfZTb2CMrHKubT8TSVlb_KdX3wAkJ3w
+1775678696s 1 https://api.dandiarchive.org/api/zarr/fb7d2513-4b16-4fb6-a9d0-a51154ed3edd/files?prefix=processing%2FVISp_4%2Fdff_timeseries%2Fdff_timeseries%2Frois%2F.zarray&download=true
+1775678696s 1 https://dandiarchive.s3.amazonaws.com/zarr/fb7d2513-4b16-4fb6-a9d0-a51154ed3edd/processing/VISp_4/event_timeseries/rois/.zarray?versionId=JFSFYu.PvjjlU6WYjFlo6ilGZcCBWNeO
+1775678696s 1 https://api.dandiarchive.org/api/zarr/fb7d2513-4b16-4fb6-a9d0-a51154ed3edd/files?prefix=processing%2FVISp_4%2Fevent_timeseries%2Frois%2F.zarray&download=true
+1775678696s 1 https://dandiarchive.s3.amazonaws.com/zarr/fb7d2513-4b16-4fb6-a9d0-a51154ed3edd/processing/VISp_4/image_segmentation/roi_table/id/.zarray?versionId=GvOeSxan7PkpCl24MopgxgdOX1hN.AXA
+1775678696s 1 https://api.dandiarchive.org/api/zarr/fb7d2513-4b16-4fb6-a9d0-a51154ed3edd/files?prefix=processing%2FVISp_4%2Fimage_segmentation%2Froi_table%2Fid%2F.zarray&download=true
+1775678698s 1 https://dandiarchive.s3.amazonaws.com/zarr/fb7d2513-4b16-4fb6-a9d0-a51154ed3edd/processing/VISp_4/image_segmentation/roi_table/is_dendrite/.zarray?versionId=amK1c.Y7OHZNzLINVi9XU3J2BxfdcUJP
+1775678698s 1 https://api.dandiarchive.org/api/zarr/fb7d2513-4b16-4fb6-a9d0-a51154ed3edd/files?prefix=processing%2FVISp_4%2Fimage_segmentation%2Froi_table%2Fis_dendrite%2F.zarray&download=true
+1775678698s 1 https://dandiarchive.s3.amazonaws.com/zarr/fb7d2513-4b16-4fb6-a9d0-a51154ed3edd/processing/VISp_4/image_segmentation/roi_table/is_soma/.zarray?versionId=7Hwd6y1pNtE7YRoGI4Ow_UQ9EgZMpWfl
+1775678698s 1 https://api.dandiarchive.org/api/zarr/fb7d2513-4b16-4fb6-a9d0-a51154ed3edd/files?prefix=processing%2FVISp_4%2Fimage_segmentation%2Froi_table%2Fis_soma%2F.zarray&download=true
+1775678712s 1 https://dandiarchive.s3.amazonaws.com/zarr/fb7d2513-4b16-4fb6-a9d0-a51154ed3edd/processing/VISp_4/neuropil_corrected_timeseries/rois/.zarray?versionId=MZ1rPmYim3LYnDHXqop3hDM0w2vN.DxY
+1775678712s 1 https://api.dandiarchive.org/api/zarr/fb7d2513-4b16-4fb6-a9d0-a51154ed3edd/files?prefix=processing%2FVISp_4%2Fneuropil_corrected_timeseries%2Frois%2F.zarray&download=true
+1775678712s 1 https://dandiarchive.s3.amazonaws.com/zarr/fb7d2513-4b16-4fb6-a9d0-a51154ed3edd/processing/VISp_4/neuropil_fluorescence_timeseries/rois/.zarray?versionId=uF3FVn1E9bIZVkeH1aIuNg96cd5YaYZy
+1775678712s 1 https://api.dandiarchive.org/api/zarr/fb7d2513-4b16-4fb6-a9d0-a51154ed3edd/files?prefix=processing%2FVISp_4%2Fneuropil_fluorescence_timeseries%2Frois%2F.zarray&download=true
+1775678713s 1 https://dandiarchive.s3.amazonaws.com/zarr/fb7d2513-4b16-4fb6-a9d0-a51154ed3edd/processing/VISp_4/raw_timeseries/ROI_fluorescence_timeseries/rois/.zarray?versionId=koQsKy8Q9fGPEMnQSBJzcaWRSVIc3vYs
+1775678713s 1 https://api.dandiarchive.org/api/zarr/fb7d2513-4b16-4fb6-a9d0-a51154ed3edd/files?prefix=processing%2FVISp_4%2Fraw_timeseries%2FROI_fluorescence_timeseries%2Frois%2F.zarray&download=true
